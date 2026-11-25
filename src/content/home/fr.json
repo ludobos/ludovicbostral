@@ -38,6 +38,7 @@
     "alsoLinks": [
       { "text": "Essais", "url": "/essais/" },
       { "text": "Livres", "url": "https://www.amazon.fr/stores/Ludovic-Bostral/author/B0F72QFZLY" },
+      { "text": "Kinzaverse : deux nouvelles gratuites", "url": "https://kinzaverse.com/#nouvelles-gratuites" },
       { "text": "Vertical Drama", "url": "https://verticaldrama.tv/" },
       { "text": "Newsletter", "url": "https://www.streaming-radar.com/" }
     ],
@@ -87,7 +88,8 @@
       "items": [
         { "text": "Rapports sur Lens", "url": "https://lens.streaming-radar.com/" },
         { "text": "Vertical What ? Épisode 1 : Twist (YouTube Short)", "url": "https://www.youtube.com/shorts/kcNa8EsPXOI" },
-        { "text": "Essais", "url": "/essais/" }
+        { "text": "Essais", "url": "/essais/" },
+        { "text": "Bienvenue à Kinza ! (recueil de nouvelles)", "url": "https://kinzaverse.com/bienvenue-a-kinza" }
       ]
     },
     "links": {
