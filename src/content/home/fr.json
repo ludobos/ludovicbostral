@@ -42,7 +42,7 @@
       { "text": "Vertical Drama", "url": "https://verticaldrama.tv/" },
       { "text": "Newsletter", "url": "https://www.streaming-radar.com/" }
     ],
-    "award": "Prix Alain le Bussy 2026 (ex aequo) pour la nouvelle « Lume-saudade ». <a href=\"/a-propos/\">En savoir plus</a>",
+    "award": "Prix Alain le Bussy 2026 (ex aequo) pour la nouvelle « Lume-saudade ». <a href=\"/fiction/\">En savoir plus</a>",
     "side": "Depuis février 2026, je suis aussi investisseur non exécutif du bar <a href=\"https://www.lewagon-nantes.com/\">Le Wagon</a>, quai de la Fosse à Nantes. J'y développe des outils IA pour la gestion de bar. Si vous êtes dans la restauration à Nantes, on peut en parler."
   },
   "contact": {
@@ -79,7 +79,7 @@
     "distinctions": {
       "title": "Distinctions",
       "items": [
-        "Prix Alain le Bussy 2026 (ex aequo) pour la nouvelle « Lume-saudade », parmi 255 nouvelles soumises. Publiée dans la revue Galaxies n°96, octobre 2026. <a href=\"https://archivesprixlebussy.yolasite.com/PALB-2026.php\">Palmarès officiel</a>.",
+        "Prix Alain le Bussy 2026 (ex aequo) pour la nouvelle « Lume-saudade », parmi 255 nouvelles soumises. Publiée dans la revue Galaxies n°96, octobre 2026. <a href=\"https://archivesprixlebussy.yolasite.com/PALB-2026.php\">Palmarès du prix</a>.",
         "Serveur MCP <a href=\"https://claude.ai/directory/streaming-radar\">Streaming Radar</a> référencé dans le répertoire de connecteurs de Claude."
       ]
     },
@@ -133,14 +133,15 @@
         "links": [
           { "text": "Page du podcast", "url": "https://kinzaverse.com/podcast" },
           { "text": "Apple Podcasts", "url": "https://podcasts.apple.com/fr/podcast/bienvenue-%C3%A0-kinza/id6839502753" },
-          { "text": "Spotify", "url": "https://open.spotify.com/show/1LOQGbYTxa7xmntjiQCiHB" }
+          { "text": "Spotify", "url": "https://open.spotify.com/show/1LOQGbYTxa7xmntjiQCiHB" },
+          { "text": "YouTube", "url": "https://www.youtube.com/@Kinza-verse/podcasts" }
         ]
       },
       {
         "title": "« Lume-saudade », prix Alain le Bussy 2026",
         "text": "Ma nouvelle « Lume-saudade » a reçu le prix Alain le Bussy 2026 (ex aequo), parmi 255 nouvelles soumises. Elle est publiée dans la revue Galaxies n°96, octobre 2026. Le prix porte sur cette nouvelle seule.",
         "links": [
-          { "text": "Palmarès officiel", "url": "https://archivesprixlebussy.yolasite.com/PALB-2026.php" },
+          { "text": "Palmarès du prix", "url": "https://archivesprixlebussy.yolasite.com/PALB-2026.php" },
           { "text": "Galaxies n°96", "url": "https://galaxiessf.com/produit/gsf-96/" }
         ]
       }

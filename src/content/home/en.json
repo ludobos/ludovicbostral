@@ -42,7 +42,7 @@
       { "text": "Vertical Drama", "url": "https://verticaldrama.tv/" },
       { "text": "Newsletter", "url": "https://www.streaming-radar.com/" }
     ],
-    "award": "Alain le Bussy Award 2026 (joint first prize) for the short story \"Lume-saudade\". <a href=\"/en/about/\">Learn more</a>",
+    "award": "Alain le Bussy Award 2026 (joint first prize) for the short story \"Lume-saudade\". <a href=\"/en/fiction/\">Learn more</a>",
     "side": "Since February 2026, I am also a non-executive investor in <a href=\"https://www.lewagon-nantes.com/\">Le Wagon</a>, a bar on quai de la Fosse in Nantes. I build AI tools for bar management there. If you're in hospitality in Nantes, let's talk."
   },
   "contact": {
@@ -79,7 +79,7 @@
     "distinctions": {
       "title": "Awards",
       "items": [
-        "Alain le Bussy Award 2026 (joint first prize) for the science-fiction short story \"Lume-saudade\", out of 255 submissions. Published in Galaxies #96, October 2026. <a href=\"https://archivesprixlebussy.yolasite.com/PALB-2026.php\">Official results</a>.",
+        "Alain le Bussy Award 2026 (joint first prize) for the science-fiction short story \"Lume-saudade\", out of 255 submissions. Published in Galaxies #96, October 2026. <a href=\"https://archivesprixlebussy.yolasite.com/PALB-2026.php\">Award results</a>.",
         "<a href=\"https://claude.ai/directory/streaming-radar\">Streaming Radar</a> MCP server listed in the Claude connectors directory."
       ]
     },
@@ -107,7 +107,7 @@
   "fiction": {
     "meta": {
       "title": "Fiction - Ludovic Bostral",
-      "description": "Kinzaverse, the short story collection Bienvenue à Kinza !, its podcast read by my AI-recreated voice, and the short story \"Lume-saudade\", Alain le Bussy Award 2026."
+      "description": "Kinzaverse, the short story collection Bienvenue à Kinza !, its podcast read by my AI-recreated voice, and the short story “Lume-saudade”, Alain le Bussy Award 2026."
     },
     "title": "Fiction",
     "intro": "I also write fiction, in French.",
@@ -133,14 +133,15 @@
         "links": [
           { "text": "Podcast page", "url": "https://kinzaverse.com/podcast" },
           { "text": "Apple Podcasts", "url": "https://podcasts.apple.com/fr/podcast/bienvenue-%C3%A0-kinza/id6839502753" },
-          { "text": "Spotify", "url": "https://open.spotify.com/show/1LOQGbYTxa7xmntjiQCiHB" }
+          { "text": "Spotify", "url": "https://open.spotify.com/show/1LOQGbYTxa7xmntjiQCiHB" },
+          { "text": "YouTube", "url": "https://www.youtube.com/@Kinza-verse/podcasts" }
         ]
       },
       {
-        "title": "\"Lume-saudade\", Alain le Bussy Award 2026",
-        "text": "My short story \"Lume-saudade\" received the Alain le Bussy Award 2026 (joint first prize), out of 255 submissions. It is published in Galaxies #96, October 2026. The award is for this story only.",
+        "title": "“Lume-saudade”, Alain le Bussy Award 2026",
+        "text": "My short story “Lume-saudade” received the Alain le Bussy Award 2026 (joint first prize), out of 255 submissions. It is published in Galaxies #96, October 2026. The award is for this story only.",
         "links": [
-          { "text": "Official results", "url": "https://archivesprixlebussy.yolasite.com/PALB-2026.php" },
+          { "text": "Award results", "url": "https://archivesprixlebussy.yolasite.com/PALB-2026.php" },
           { "text": "Galaxies #96", "url": "https://galaxiessf.com/produit/gsf-96/" }
         ]
       }

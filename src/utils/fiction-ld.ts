@@ -53,7 +53,8 @@ export function getFictionLd(lang: 'fr' | 'en') {
         url: "https://kinzaverse.com/podcast",
         sameAs: [
           "https://podcasts.apple.com/fr/podcast/bienvenue-%C3%A0-kinza/id6839502753",
-          "https://open.spotify.com/show/1LOQGbYTxa7xmntjiQCiHB"
+          "https://open.spotify.com/show/1LOQGbYTxa7xmntjiQCiHB",
+          "https://www.youtube.com/@Kinza-verse/podcasts"
         ]
       },
       {
