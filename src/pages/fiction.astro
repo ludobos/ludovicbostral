@@ -1,0 +1,28 @@
+---
+import Base from '../layouts/Base.astro';
+import { getHomeContent } from '../utils/i18n';
+import { getFictionLd } from '../utils/fiction-ld';
+
+const lang = 'fr';
+const f = getHomeContent(lang).fiction;
+---
+<Base title={f.meta.title} description={f.meta.description} lang={lang} alternateUrl="/en/fiction/" extraLd={getFictionLd(lang)}>
+  <section class="about">
+    <div class="container container--narrow">
+      <h1 class="about__title">{f.title}</h1>
+      <p class="about__bio">{f.intro}</p>
+
+      {f.sections.map(section => (
+        <>
+          <h2 class="about__subtitle">{section.title}</h2>
+          <p class="about__bio">{section.text}</p>
+          <p class="fiction__links">
+            {section.links.map((link, i) => (
+              <>{i > 0 && ' · '}<a href={link.url}>{link.text}</a></>
+            ))}
+          </p>
+        </>
+      ))}
+    </div>
+  </section>
+</Base>

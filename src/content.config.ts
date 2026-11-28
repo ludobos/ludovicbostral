@@ -34,7 +34,13 @@ const home = defineCollection({
       publications: z.object({ title: z.string(), items: z.array(linkSchema) }),
       links: z.object({ title: z.string(), items: z.array(linkSchema) }),
     }),
-    footer: z.object({ copyright: z.string(), privacy: z.string(), terms: z.string(), essais: z.string() }),
+    fiction: z.object({
+      meta: z.object({ title: z.string(), description: z.string() }),
+      title: z.string(),
+      intro: z.string(),
+      sections: z.array(z.object({ title: z.string(), text: z.string(), links: z.array(linkSchema) })),
+    }),
+    footer: z.object({ copyright: z.string(), privacy: z.string(), terms: z.string(), essais: z.string(), fiction: z.string() }),
   }),
 });
 

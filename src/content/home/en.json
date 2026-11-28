@@ -104,10 +104,53 @@
       ]
     }
   },
+  "fiction": {
+    "meta": {
+      "title": "Fiction - Ludovic Bostral",
+      "description": "Kinzaverse, the short story collection Bienvenue à Kinza !, its podcast read by my AI-recreated voice, and the short story \"Lume-saudade\", Alain le Bussy Award 2026."
+    },
+    "title": "Fiction",
+    "intro": "I also write fiction, in French.",
+    "sections": [
+      {
+        "title": "Kinzaverse",
+        "text": "The world of my short stories: Kinza, Haut-Katanga, 2038.",
+        "links": [
+          { "text": "kinzaverse.com", "url": "https://kinzaverse.com/" }
+        ]
+      },
+      {
+        "title": "Bienvenue à Kinza !",
+        "text": "Short story collection in French. Paperback, 128 pages, €7.99. Also available as an ebook.",
+        "links": [
+          { "text": "Paperback on Amazon", "url": "https://www.amazon.fr/dp/B0HSSW8X7B" },
+          { "text": "Ebook on Amazon", "url": "https://www.amazon.fr/dp/B0HSQHRV5D" }
+        ]
+      },
+      {
+        "title": "Bienvenue à Kinza, the podcast",
+        "text": "The stories of the collection, read in French by my AI-recreated voice.",
+        "links": [
+          { "text": "Podcast page", "url": "https://kinzaverse.com/podcast" },
+          { "text": "Apple Podcasts", "url": "https://podcasts.apple.com/fr/podcast/bienvenue-%C3%A0-kinza/id6839502753" },
+          { "text": "Spotify", "url": "https://open.spotify.com/show/1LOQGbYTxa7xmntjiQCiHB" }
+        ]
+      },
+      {
+        "title": "\"Lume-saudade\", Alain le Bussy Award 2026",
+        "text": "My short story \"Lume-saudade\" received the Alain le Bussy Award 2026 (joint first prize), out of 255 submissions. It is published in Galaxies #96, October 2026. The award is for this story only.",
+        "links": [
+          { "text": "Official results", "url": "https://archivesprixlebussy.yolasite.com/PALB-2026.php" },
+          { "text": "Galaxies #96", "url": "https://galaxiessf.com/produit/gsf-96/" }
+        ]
+      }
+    ]
+  },
   "footer": {
     "copyright": "2026 Ludovic Bostral",
     "privacy": "Privacy",
     "terms": "Terms",
-    "essais": "Essays"
+    "essais": "Essays",
+    "fiction": "Fiction"
   }
 }

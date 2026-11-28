@@ -475,6 +475,13 @@ a.profile__career-company:hover {
   padding: 4px 0;
 }
 
+/* ==================== FICTION ==================== */
+.fiction__links {
+  color: var(--text-secondary);
+  font-size: 0.9375rem;
+  line-height: 1.7;
+}
+
 /* ==================== CONTACT ==================== */
 .contact {
   padding-top: 32px;
