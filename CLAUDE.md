@@ -90,7 +90,7 @@ All text is in JSON data files, not in components:
 - Canonical host everywhere: `https://www.bostral.com` (astro.config `site`, canonicals, JSON-LD `@id`s).
 - `Base.astro` emits Person (`#person`, with `award`) + WebSite (`#website`) JSON-LD on every page.
 - Subpages pass `alternateUrl` (cross-language hreflang) and optionally `extraLd` (page-level JSON-LD, e.g. ProfilePage on about pages) to `Base.astro`.
-- `og:image` is `/assets/og-image.png` (1200×630 PNG — social crawlers don't render SVG). Regenerate from `og-image.svg` if the design changes.
+- `og:image` is `/assets/og-image.png` (FR) and `/assets/og-image-en.png` (EN), 1200×630 PNG (social crawlers don't render SVG). Generated with Codex image generation on 2026-12-06; the banner `streaming-radar-banner.webp` (1200×200) too, with no statistics so it never goes stale.
 - Sitemap is `sitemap-index.xml` (referenced in robots.txt); static essay URLs are listed in `customPages` in astro.config — add new essays there too.
 - FR copy must be fully accented French, with French typography: U+00A0 before « : », inside « », after « n° » ; U+202F before ; ! ?
 - Career dates follow the LinkedIn profile. Streaming Radar is dated 2025. No fractional CTO offer on this site.
