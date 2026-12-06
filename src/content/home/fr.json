@@ -6,7 +6,7 @@
   },
   "hero": {
     "name": "Ludovic Bostral",
-    "subtitle": "Analyste streaming · CTO à temps partagé · <a href=\"https://www.ycombinator.com/companies/afrostream\" class=\"hero__yc-link\"><img src=\"/assets/yc-favicon.ico\" alt=\"YC\" width=\"14\" height=\"14\" class=\"hero__yc-logo\" /> YC S15</a>",
+    "subtitle": "Analyste streaming · <a href=\"https://www.ycombinator.com/companies/afrostream\" class=\"hero__yc-link\"><img src=\"/assets/yc-favicon.ico\" alt=\"YC\" width=\"14\" height=\"14\" class=\"hero__yc-logo\" /> YC S15</a>",
     "tagline": "J'analyse les marchés du streaming, je construis des playbooks à partir des données, et j'aide les équipes à les exécuter.",
     "context": "Fondateur de Streaming Radar. 25 ans d'opérationnel, de M6 Replay aux marchés émergents.",
     "ctaPrimary": { "text": "Rapports sur Lens", "url": "https://lens.streaming-radar.com/" },
