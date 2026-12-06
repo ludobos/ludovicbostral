@@ -28,18 +28,23 @@ export function getFictionLd(lang: 'fr' | 'en') {
         inLanguage: "fr",
         author: person,
         url: "https://kinzaverse.com/bienvenue-a-kinza",
+        sameAs: ["https://www.wikidata.org/wiki/Q142283784"],
         workExample: [
           {
             "@type": "Book",
             bookFormat: "https://schema.org/Paperback",
             numberOfPages: 128,
+            isbn: "9798145645491",
+            datePublished: "2026-11-24",
             url: "https://www.amazon.fr/dp/B0HSSW8X7B",
             offers: { "@type": "Offer", price: "7.99", priceCurrency: "EUR", url: "https://www.amazon.fr/dp/B0HSSW8X7B" }
           },
           {
             "@type": "Book",
             bookFormat: "https://schema.org/EBook",
-            url: "https://www.amazon.fr/dp/B0HSQHRV5D"
+            datePublished: "2026-11-23",
+            url: "https://www.amazon.fr/dp/B0HSQHRV5D",
+            offers: { "@type": "Offer", price: "2.99", priceCurrency: "EUR", url: "https://www.amazon.fr/dp/B0HSQHRV5D" }
           }
         ]
       },
@@ -63,7 +68,7 @@ export function getFictionLd(lang: 'fr' | 'en') {
         name: "Lume-saudade",
         inLanguage: "fr",
         author: person,
-        award: "Prix Alain le Bussy 2026 (ex aequo)",
+        award: "Prix Alain le Bussy 2026 (ex æquo)",
         isPartOf: {
           "@type": "PublicationIssue",
           issueNumber: "96",

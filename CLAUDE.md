@@ -2,7 +2,7 @@
 
 ## Project Overview
 Personal site for Ludovic Bostral, founder of Streaming Radar.
-Compact one-pager (Hero + Profile + Contact) plus an About page, essays, and legal pages.
+Compact one-pager (Hero + Profile + Contact) plus About, Fiction, essays, and legal pages.
 Positioning: personal brand / entity SEO hub — traffic destination is Lens and Streaming Radar.
 Two languages: FR (default at /) and EN (at /en/).
 Canonical host: https://www.bostral.com (bostral.com and ludovic.bostral.com redirect to it).
@@ -36,12 +36,14 @@ Canonical host: https://www.bostral.com (bostral.com and ludovic.bostral.com red
 │   │   └── CookieConsent.astro
 │   ├── pages/
 │   │   ├── index.astro      # FR home
-│   │   ├── a-propos.astro   # FR about (bio, distinctions, publications) + ProfilePage JSON-LD
+│   │   ├── a-propos.astro   # FR about (bio, distinctions, publications) + ProfilePage JSON-LD (dateModified = about.updated in JSON)
+│   │   ├── fiction.astro    # FR fiction (linked from footer, award line and bio; not in the top nav) + Book/PodcastSeries/ShortStory JSON-LD
 │   │   ├── privacy.astro
 │   │   ├── terms.astro
 │   │   └── en/
 │   │       ├── index.astro  # EN home
 │   │       ├── about.astro  # EN about
+│   │       ├── fiction.astro # EN fiction
 │   │       ├── privacy.astro
 │   │       └── terms.astro
 │   ├── styles/
@@ -50,7 +52,8 @@ Canonical host: https://www.bostral.com (bostral.com and ludovic.bostral.com red
 │   │   ├── base.css       # Reset + typography
 │   │   └── components.css # All section styles
 │   └── utils/
-│       └── i18n.ts        # Content loader helper
+│       ├── i18n.ts        # Content loader helper
+│       └── fiction-ld.ts  # Fiction page JSON-LD (award on the ShortStory only)
 ├── public/
 │   ├── fonts/             # 8 woff2 files
 │   ├── call/index.html    # Cal.com redirect (preserved from old site)
@@ -89,7 +92,9 @@ All text is in JSON data files, not in components:
 - Subpages pass `alternateUrl` (cross-language hreflang) and optionally `extraLd` (page-level JSON-LD, e.g. ProfilePage on about pages) to `Base.astro`.
 - `og:image` is `/assets/og-image.png` (1200×630 PNG — social crawlers don't render SVG). Regenerate from `og-image.svg` if the design changes.
 - Sitemap is `sitemap-index.xml` (referenced in robots.txt); static essay URLs are listed in `customPages` in astro.config — add new essays there too.
-- FR copy must be fully accented French.
+- FR copy must be fully accented French, with French typography: U+00A0 before « : », inside « », after « n° » ; U+202F before ; ! ?
+- Career dates follow the LinkedIn profile. Streaming Radar is dated 2025. No fractional CTO offer on this site.
+- Bump `about.updated` (fr.json and en.json) when the bio changes; it feeds ProfilePage `dateModified`.
 
 ## Common Tasks
 

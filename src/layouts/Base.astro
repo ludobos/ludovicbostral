@@ -24,9 +24,13 @@ const personLd = {
   url: "https://www.bostral.com/",
   jobTitle: "Streaming and vertical drama analyst, founder of Streaming Radar",
   homeLocation: { "@type": "Place", name: "Nantes, France" },
-  description: "Founder and analyst — Streaming Lens, verticaldrama.tv and Streaming Radar. Vertical drama, micro-drama and streaming intelligence.",
-  knowsAbout: ["Vertical drama", "Micro-drama", "Streaming", "OTT Africa", "Media analysis"],
-  award: ["Prix Alain le Bussy 2026 (ex aequo) — nouvelle « Lume-saudade », revue Galaxies"],
+  description: "French streaming analyst, founder of Streaming Radar, Streaming Lens and verticaldrama.tv. Former CTO of Afrostream (YC S15), Majelan and Kessel, Chief Platform Officer of Trace+. Science fiction author, Alain le Bussy Award 2026 (joint winner).",
+  knowsAbout: ["Vertical drama", "Micro-drama", "Streaming", "OTT", "OTT Africa", "Creator economy", "Media analysis", "Video streaming technology", "Science fiction"],
+  alumniOf: [
+    { "@type": "CollegeOrUniversity", name: "Polytech Nantes" },
+    { "@type": "Organization", name: "Y Combinator", url: "https://www.ycombinator.com/" }
+  ],
+  award: ["Prix Alain le Bussy 2026 (ex æquo) — nouvelle « Lume-saudade », revue Galaxies n° 96"],
   knowsLanguage: ["fr", "en"],
   worksFor: {
     "@type": "Organization",
@@ -44,7 +48,11 @@ const personLd = {
     "https://medium.com/@ludobos",
     "https://lens.streaming-radar.com/about",
     "https://verticaldrama.tv/about/",
-    "https://www.streaming-radar.com"
+    "https://www.streaming-radar.com",
+    "https://www.wikidata.org/wiki/Q142283783",
+    "https://www.goodreads.com/author/show/56049883",
+    "https://www.babelio.com/auteur/Ludovic-Bostral/886514",
+    "https://www.amazon.fr/stores/Ludovic-Bostral/author/B0F72QFZLY"
   ]
 };
 const websiteLd = {
@@ -70,6 +78,7 @@ const ogLocaleAlternate = lang === 'fr' ? 'en_US' : 'fr_FR';
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>{title}</title>
   <meta name="description" content={description}>
+  <meta name="author" content="Ludovic Bostral">
   <link rel="canonical" href={canonicalUrl}>
 
   <link rel="preload" href="/fonts/SpaceGrotesk-Regular.woff2" as="font" type="font/woff2" crossorigin>
@@ -123,7 +132,7 @@ const ogLocaleAlternate = lang === 'fr' ? 'en_US' : 'fr_FR';
   {extraLd && <script type="application/ld+json" set:html={JSON.stringify(extraLd)} />}
 </head>
 <body>
-  <Header lang={lang} />
+  <Header lang={lang} alternateUrl={alternateUrl} />
   <main>
     <slot />
   </main>

@@ -1,11 +1,45 @@
 # Ludovic Bostral
 
-> Analyste streaming français, fondateur de Streaming Radar et de Vertical Drama, basé à Nantes. Ce site est la page de référence sur la personne. Les rapports et les données sont sur Streaming Lens.
+> Analyste streaming français, basé à Nantes. Fondateur de Streaming Radar (analyse hebdomadaire du streaming, depuis 2025), de Streaming Lens (rapports et données de marché, serveur MCP) et de verticaldrama.tv (index éditorial du vertical drama). Auteur de science-fiction en français, lauréat du prix Alain le Bussy 2026 (ex æquo) pour la nouvelle « Lume-saudade ». Ce site est la page de référence sur la personne.
+
+## Parcours
+
+- 2025-2026 : Chief Platform Officer, TRACE (produit et technique de Trace+ : web, mobile, TV connectée)
+- 2021-2023 : CTO, Kessel (newsletters)
+- 2018-2020 : CTO, Majelan (podcasts)
+- 2017-2018 : Chief Innovation Officer, Pixagility (OTT, TV sur IP)
+- 2015 : Deputy CTO vidéo, Molotov (équipe initiale)
+- 2014-2017 : cofondateur et CTO, Afrostream (SVOD afro, Y Combinator S15, 2,5 M$ levés)
+- 2007-2013 : M6 Web, chef de projet technique puis R&D Manager ; création de M6 Replay
+- 2004-2007 : R&D Video Director, Netia
+- 2000-2004 : développeur puis R&D Manager, Manreo
+- Formation : ingénieur Polytech Nantes (génie logiciel)
+
+## Ce qu'il propose
+
+- Rapports et données : Streaming Lens
+- Missions courtes pour diffuseurs, plateformes, startups et investisseurs : briefings de direction, études de marché, due diligence média et technique
+- Contact : ludovic@streaming-radar.com, appel de 30 min sur https://www.bostral.com/call
+
+## Pages
 
 - [Accueil](https://www.bostral.com/): parcours, activités, contact
 - [À propos](https://www.bostral.com/a-propos/): biographie, distinctions, profils
 - [About (EN)](https://www.bostral.com/en/about/): biography, awards, profiles
+- [Fiction](https://www.bostral.com/fiction/): Kinzaverse, recueil Bienvenue à Kinza !, podcast, prix Alain le Bussy 2026
 - [Essais](https://www.bostral.com/essais/): essais long format
+
+## Fiction
+
+- Bienvenue à Kinza ! (2026) : recueil de 15 nouvelles, autoédité ; broché 128 pages, ISBN 979-8145645491
+- « Lume-saudade » : prix Alain le Bussy 2026, ex æquo ; publiée dans Galaxies n° 96 (octobre 2026) ; ne figure pas dans le recueil
+- Ils marchent encore (2025) et Les Veilleurs félins (2025)
+
+## Liens externes
+
 - [Streaming Lens](https://lens.streaming-radar.com/): rapports et données de marché, serveur MCP
-- [Streaming Radar](https://www.streaming-radar.com/): newsletter hebdomadaire
+- [Streaming Radar](https://www.streaming-radar.com/): analyse hebdomadaire
 - [Vertical Drama](https://verticaldrama.tv/): couverture des shows verticaux
+- [Kinzaverse](https://kinzaverse.com/): univers de fiction
+- [LinkedIn](https://www.linkedin.com/in/ludovicbostral/)
+- [Wikidata](https://www.wikidata.org/wiki/Q142283783)

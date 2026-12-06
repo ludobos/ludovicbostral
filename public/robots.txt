@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
 
+# Assistants et moteurs IA bienvenus. Résumé du site pour eux : https://www.bostral.com/llms.txt
+
 Sitemap: https://www.bostral.com/sitemap-index.xml

@@ -29,6 +29,7 @@ const home = defineCollection({
     about: z.object({
       meta: z.object({ title: z.string(), description: z.string() }),
       title: z.string(),
+      updated: z.string(),
       bio: z.array(z.string()),
       distinctions: z.object({ title: z.string(), items: z.array(z.string()) }),
       publications: z.object({ title: z.string(), items: z.array(linkSchema) }),

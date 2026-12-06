@@ -83,8 +83,24 @@
 }
 
 @media (max-width: 768px) {
+  .site-header__inner {
+    flex-wrap: wrap;
+    height: auto;
+    padding-top: 12px;
+    padding-bottom: 8px;
+    row-gap: 8px;
+  }
+
   .site-header__nav {
-    display: none;
+    order: 3;
+    width: 100%;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 16px;
+  }
+
+  .site-header__nav a {
+    font-size: 0.8125rem;
   }
 }
 
@@ -377,7 +393,7 @@
 }
 
 .profile__career-period {
-  color: var(--gold);
+  color: var(--accent-text);
   min-width: 100px;
   flex-shrink: 0;
 }

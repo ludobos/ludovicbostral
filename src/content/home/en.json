@@ -1,14 +1,14 @@
 {
   "lang": "en",
   "meta": {
-    "title": "Ludovic Bostral - Streaming intelligence & advisory",
-    "description": "Streaming analyst. Intelligence reports, data-driven playbooks and operational execution."
+    "title": "Ludovic Bostral · streaming, OTT and vertical drama analyst",
+    "description": "Streaming analyst covering OTT, vertical drama, Africa and the creator economy. Founder of Streaming Radar. Briefings, market studies, media due diligence."
   },
   "hero": {
     "name": "Ludovic Bostral",
-    "subtitle": "Streaming Analyst · <a href=\"https://www.ycombinator.com/companies/afrostream\" class=\"hero__yc-link\"><img src=\"/assets/yc-favicon.ico\" alt=\"YC\" width=\"14\" height=\"14\" class=\"hero__yc-logo\" /> YC S15</a>",
-    "tagline": "I analyze streaming markets, build data-driven playbooks, and help teams execute them.",
-    "context": "Founder of Streaming Radar. 25 years hands-on, from M6 Replay to emerging markets.",
+    "subtitle": "Streaming analyst · OTT, AI, vertical drama · <a href=\"https://www.ycombinator.com/companies/afrostream\" class=\"hero__yc-link\"><img src=\"/assets/yc-favicon.ico\" alt=\"YC\" width=\"14\" height=\"14\" class=\"hero__yc-logo\" /> YC S15</a>",
+    "tagline": "I spent 25 years building streaming platforms, from M6 Replay to Trace+. I now analyse them, starting from original documents and checked numbers.",
+    "context": "Founder of Streaming Radar. My main beats are Africa, vertical drama and the creator economy.",
     "ctaPrimary": { "text": "Reports on Lens", "url": "https://lens.streaming-radar.com/" },
     "ctaSecondary": { "text": "30 min chat", "url": "/call" },
     "booklet": { "text": "Free booklet: Creator Economy, who pays creators, and for what →", "url": "https://lens.streaming-radar.com/creator-economy-booklet" },
@@ -18,21 +18,23 @@
   },
   "profile": {
     "title": "What I do",
-    "intro": "I publish streaming intelligence reports on <a href=\"https://lens.streaming-radar.com/\">Lens</a>. All data accessible via the <a href=\"https://lens.streaming-radar.com/mcp\">MCP server</a>. I also run <a href=\"https://verticaldrama.tv/\">verticaldrama.tv</a>, the independent editorial index of vertical drama. The free booklet <a href=\"https://lens.streaming-radar.com/creator-economy-booklet\">Creator Economy: who pays creators, and for what</a> describes eight ways to pay a creator, each through one case. This data feeds into concrete playbooks - launch strategy, positioning, pricing, distribution - that I help teams deploy on the ground.",
+    "intro": "I publish Streaming Radar, a weekly analysis of the streaming business, and intelligence reports on <a href=\"https://lens.streaming-radar.com/\">Lens</a>. The data is available through the <a href=\"https://lens.streaming-radar.com/mcp\">MCP server</a>. I also run <a href=\"https://verticaldrama.tv/\">verticaldrama.tv</a>, the independent editorial index of vertical drama. The free booklet <a href=\"https://lens.streaming-radar.com/creator-economy-booklet\">Creator Economy: who pays creators, and for what</a> describes eight ways to pay a creator, each through one case. I take on a small number of short engagements with broadcasters, platforms, startups and investors: executive briefings, market studies, media and technical due diligence.",
     "lensLink": { "text": "All reports on Lens", "url": "https://lens.streaming-radar.com/" },
     "careerTitle": "Track record",
     "career": [
-      { "period": "2023-now", "company": "Streaming Radar", "url": "https://www.streaming-radar.com/", "role": "Founder", "detail": "Reports, data, MCP" },
+      { "period": "2025-now", "company": "Streaming Radar", "url": "https://www.streaming-radar.com/", "role": "Founder", "detail": "Analysis, Lens, MCP" },
       { "period": "2024-now", "company": "Vertical Drama", "url": "https://verticaldrama.tv/", "role": "Founder", "detail": "Vertical shows coverage" },
       { "period": "2026", "company": "FFMPuzzle", "url": "https://ffmpuzzle.com/", "role": "Creator", "detail": "ffmpuzzle.com" },
-      { "period": "2021-2023", "company": "TRACE+", "url": "", "role": "Platform Manager", "detail": "SVOD, 40+ countries" },
-      { "period": "2019-2021", "company": "Kessel", "url": "", "role": "CTO", "detail": "French Substack, newsletters" },
-      { "period": "2017-2019", "company": "Pixagility", "url": "", "role": "VP Eng", "detail": "OTT platforms, TV over IP" },
-      { "period": "2015-2017", "company": "Majelan", "url": "", "role": "CTO", "detail": "Podcasts" },
-      { "period": "2015", "company": "Molotov", "url": "https://molotov.tv/", "role": "Early team", "detail": "Live + replay video" },
-      { "period": "2014-2015", "company": "Afrostream", "url": "", "role": "CTO & Co-founder", "detail": "Afro SVOD, YC S15" },
-      { "period": "2007-2014", "company": "M6 Web", "url": "", "role": "Dev then Architect", "detail": "M6 Replay, 6play" },
-      { "period": "2000-2007", "company": "Manreo", "url": "", "role": "Dev then Lead Dev", "detail": "" }
+      { "period": "2025-2026", "company": "TRACE", "url": "https://www.trace.plus/", "role": "Chief Platform Officer", "detail": "Trace+, web, mobile, TV" },
+      { "period": "2021-2023", "company": "Kessel", "url": "", "role": "CTO", "detail": "French Substack, newsletters" },
+      { "period": "2018-2020", "company": "Majelan", "url": "", "role": "CTO", "detail": "Podcasts" },
+      { "period": "2017-2018", "company": "Pixagility", "url": "", "role": "Chief Innovation Officer", "detail": "OTT, TV over IP" },
+      { "period": "2015", "company": "Molotov", "url": "https://molotov.tv/", "role": "Deputy CTO, video", "detail": "Early team, live and replay" },
+      { "period": "2014-2017", "company": "Afrostream", "url": "", "role": "Co-founder & CTO", "detail": "SVOD afro, YC S15" },
+      { "period": "2013-2017", "company": "Digibos", "url": "", "role": "Founder, consultant", "detail": "DRM, video" },
+      { "period": "2007-2013", "company": "M6 Web", "url": "", "role": "Project manager, then R&D Manager", "detail": "M6 Replay, 6play" },
+      { "period": "2004-2007", "company": "Netia", "url": "", "role": "R&D Video Director", "detail": "Manreo products" },
+      { "period": "2000-2004", "company": "Manreo", "url": "", "role": "Developer, then R&D Manager", "detail": "" }
     ],
     "also": "Long-form essays and a weekly streaming newsletter.",
     "alsoLinks": [
@@ -66,15 +68,16 @@
   "about": {
     "meta": {
       "title": "About - Ludovic Bostral",
-      "description": "Ludovic Bostral's background: 25 years in streaming, from M6 Replay to Streaming Radar. Awards, publications and profiles."
+      "description": "Ludovic Bostral's background: 25 years building streaming platforms, from M6 Replay to Trace+, then Streaming Radar. Awards, publications, profiles."
     },
     "title": "About",
     "bio": [
       "Ludovic Bostral is a French streaming analyst, founder of <a href=\"https://www.streaming-radar.com/\">Streaming Radar</a> and <a href=\"https://verticaldrama.tv/\">Vertical Drama</a>, based in Nantes.",
-      "I'm Ludovic Bostral, a streaming analyst and the founder of <a href=\"https://www.streaming-radar.com/\">Streaming Radar</a>, based in Nantes, France. For 25 years I've been building and analyzing streaming platforms, from M6 Replay to emerging markets.",
-      "I started as a developer, then lead developer, at Manreo (2000-2007), before joining M6 Web (2007-2014) as a developer then architect, working on M6 Replay and 6play. In 2014 I co-founded Afrostream, an Afro-focused SVOD service that went through Y Combinator (S15 batch), as CTO. In 2015 I was part of the early team at <a href=\"https://molotov.tv/\">Molotov</a>, working on live and replay video.",
-      "I then served as CTO of Majelan (podcasts), VP Engineering at Pixagility (OTT platforms, TV over IP), CTO of Kessel (the French Substack, dedicated to newsletters), and Platform Manager at TRACE+, an SVOD service available in 40+ countries.",
-      "Since 2023 I publish streaming intelligence reports on <a href=\"https://lens.streaming-radar.com/\">Lens</a> through Streaming Radar: data, playbooks and an MCP server. I also founded <a href=\"https://verticaldrama.tv/\">Vertical Drama</a>, covering vertical shows, and created <a href=\"https://ffmpuzzle.com/\">FFMPuzzle</a> in 2026."
+      "I'm Ludovic Bostral, a streaming analyst and the founder of <a href=\"https://www.streaming-radar.com/\">Streaming Radar</a>, based in Nantes, France. For 25 years I've been building and analysing streaming platforms, from M6 Replay to emerging markets.",
+      "I started as a developer at Manreo (2000-2004), then led video R&D at Netia (2004-2007). At M6 Web (2007-2013), first as technical project manager and then R&D Manager, I created M6 Replay and its IPTV and mobile versions. In 2014 I co-founded Afrostream, an Afro-focused SVOD service that went through Y Combinator (S15 batch) and raised $2.5M. I was its CTO until 2017. In 2015 I was also Deputy CTO for video in the early team at <a href=\"https://molotov.tv/\">Molotov</a>.",
+      "I then served as Chief Innovation Officer at Pixagility (2017-2018, OTT and TV over IP), CTO of Majelan (2018-2020, podcasts), CTO of Kessel (2021-2023, the French Substack), and Chief Platform Officer at TRACE (2025-2026), in charge of product and tech for Trace+ on web, mobile and connected TV.",
+      "Since 2025 I publish <a href=\"https://www.streaming-radar.com/\">Streaming Radar</a>, a weekly analysis of the streaming business, and intelligence reports on <a href=\"https://lens.streaming-radar.com/\">Lens</a>, with their data and an MCP server. I also founded <a href=\"https://verticaldrama.tv/\">Vertical Drama</a>, covering vertical shows, and created <a href=\"https://ffmpuzzle.com/\">FFMPuzzle</a> in 2026.",
+      "I take on a small number of short engagements with broadcasters, platforms, startups and investors: executive briefings, market studies, media and technical due diligence. I also write science fiction in French: <a href=\"/en/fiction/\">fiction</a>."
     ],
     "distinctions": {
       "title": "Awards",
@@ -102,12 +105,13 @@
         { "text": "Streaming Radar", "url": "https://www.streaming-radar.com" },
         { "text": "verticaldrama.tv", "url": "https://verticaldrama.tv/about/" }
       ]
-    }
+    },
+    "updated": "2026-12-06"
   },
   "fiction": {
     "meta": {
       "title": "Fiction - Ludovic Bostral",
-      "description": "Kinzaverse, the short story collection Bienvenue à Kinza !, its podcast read by my AI-recreated voice, and the short story “Lume-saudade”, Alain le Bussy Award 2026."
+      "description": "Kinzaverse, the collection Bienvenue à Kinza !, its podcast read by my AI-recreated voice, and “Lume-saudade”, Alain le Bussy Award 2026."
     },
     "title": "Fiction",
     "intro": "I also write fiction, in French.",
@@ -121,7 +125,7 @@
       },
       {
         "title": "Bienvenue à Kinza !",
-        "text": "Short story collection in French. Paperback, 128 pages, €7.99. Also available as an ebook.",
+        "text": "A collection of 15 short stories in French, set from 2032 to 2038. Paperback, 128 pages, €7.99. Ebook, €2.99.",
         "links": [
           { "text": "Paperback on Amazon", "url": "https://www.amazon.fr/dp/B0HSSW8X7B" },
           { "text": "Ebook on Amazon", "url": "https://www.amazon.fr/dp/B0HSQHRV5D" }
@@ -138,8 +142,17 @@
         ]
       },
       {
+        "title": "Other books",
+        "text": "In French: Ils marchent encore (2025), a post-apocalyptic story. Les Veilleurs félins (2025), a novel.",
+        "links": [
+          { "text": "Ils marchent encore on Amazon", "url": "https://www.amazon.fr/dp/B0F6XRR9T4" },
+          { "text": "Les Veilleurs félins on Amazon", "url": "https://www.amazon.fr/dp/B0FCCQPKTB" },
+          { "text": "Amazon author page", "url": "https://www.amazon.fr/stores/Ludovic-Bostral/author/B0F72QFZLY" }
+        ]
+      },
+      {
         "title": "“Lume-saudade”, Alain le Bussy Award 2026",
-        "text": "My short story “Lume-saudade” received the Alain le Bussy Award 2026 (joint first prize), out of 255 submissions. It is published in Galaxies #96, October 2026. The award is for this story only.",
+        "text": "My short story “Lume-saudade” received the Alain le Bussy Award 2026 (joint first prize), out of 255 submissions. It is published in Galaxies #96, October 2026. It is not part of the collection. The award is for this story only.",
         "links": [
           { "text": "Award results", "url": "https://archivesprixlebussy.yolasite.com/PALB-2026.php" },
           { "text": "Galaxies #96", "url": "https://galaxiessf.com/produit/gsf-96/" }
