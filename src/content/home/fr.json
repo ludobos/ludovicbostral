@@ -120,7 +120,8 @@
         "title": "Kinzaverse",
         "text": "L'univers de mes nouvelles : Kinza, Haut-Katanga, 2038.",
         "links": [
-          { "text": "kinzaverse.com", "url": "https://kinzaverse.com/" }
+          { "text": "kinzaverse.com", "url": "https://kinzaverse.com/" },
+          { "text": "L'auteur sur kinzaverse.com", "url": "https://kinzaverse.com/ludovic-bostral" }
         ]
       },
       {
@@ -146,7 +147,8 @@
         "text": "Ils marchent encore (2025), récit post-apocalyptique. Les Veilleurs félins (2025), roman.",
         "links": [
           { "text": "Ils marchent encore sur Amazon", "url": "https://www.amazon.fr/dp/B0F6XRR9T4" },
-          { "text": "Les Veilleurs félins sur Amazon", "url": "https://www.amazon.fr/dp/B0FCCQPKTB" },
+          { "text": "Les Veilleurs félins, ebook sur Amazon", "url": "https://www.amazon.fr/dp/B0FCCQPKTB" },
+          { "text": "Les Veilleurs félins, livre broché sur Amazon", "url": "https://www.amazon.fr/dp/B0FCD95LRT" },
           { "text": "Page auteur Amazon", "url": "https://www.amazon.fr/stores/Ludovic-Bostral/author/B0F72QFZLY" }
         ]
       },

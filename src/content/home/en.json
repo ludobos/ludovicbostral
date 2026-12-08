@@ -120,7 +120,8 @@
         "title": "Kinzaverse",
         "text": "The world of my short stories: Kinza, Haut-Katanga, 2038.",
         "links": [
-          { "text": "kinzaverse.com", "url": "https://kinzaverse.com/" }
+          { "text": "kinzaverse.com", "url": "https://kinzaverse.com/" },
+          { "text": "Author page on kinzaverse.com", "url": "https://kinzaverse.com/ludovic-bostral" }
         ]
       },
       {
@@ -146,7 +147,8 @@
         "text": "In French: Ils marchent encore (2025), a post-apocalyptic story. Les Veilleurs félins (2025), a novel.",
         "links": [
           { "text": "Ils marchent encore on Amazon", "url": "https://www.amazon.fr/dp/B0F6XRR9T4" },
-          { "text": "Les Veilleurs félins on Amazon", "url": "https://www.amazon.fr/dp/B0FCCQPKTB" },
+          { "text": "Les Veilleurs félins, ebook on Amazon", "url": "https://www.amazon.fr/dp/B0FCCQPKTB" },
+          { "text": "Les Veilleurs félins, paperback on Amazon", "url": "https://www.amazon.fr/dp/B0FCD95LRT" },
           { "text": "Amazon author page", "url": "https://www.amazon.fr/stores/Ludovic-Bostral/author/B0F72QFZLY" }
         ]
       },
