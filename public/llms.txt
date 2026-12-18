@@ -1,6 +1,6 @@
 # Ludovic Bostral
 
-> Analyste streaming français, basé à Nantes. Fondateur de Streaming Radar (analyse hebdomadaire du streaming, depuis 2025), de Streaming Lens (rapports et données de marché, serveur MCP) et de verticaldrama.tv (index éditorial du vertical drama). Auteur de science-fiction en français, lauréat du prix Alain le Bussy 2026 (ex æquo) pour la nouvelle « Lume-saudade ». Ce site est la page de référence sur la personne.
+> Ludovic Bostral est un analyste français du streaming et du vertical drama, basé à Nantes. Il a construit des plateformes de streaming pendant 25 ans, de M6 Replay à Trace+, a cofondé Afrostream (Y Combinator S15) et publie Streaming Radar depuis 2025, les rapports Streaming Lens et verticaldrama.tv. Auteur de science-fiction en français, lauréat du prix Alain le Bussy 2026 (ex æquo) pour la nouvelle « Lume-saudade ». Ce site est la page de référence sur la personne.
 
 ## Parcours
 
@@ -19,6 +19,7 @@
 
 - Rapports et données : Streaming Lens
 - Missions courtes pour diffuseurs, plateformes, startups et investisseurs : briefings de direction, études de marché, due diligence média et technique
+- Vertical drama et microdrama : https://www.bostral.com/vertical-drama/ (EN : https://www.bostral.com/en/vertical-drama/, brief écrit à ludovic@streaming-radar.com)
 - Contact : ludovic@streaming-radar.com, appel de 30 min sur https://www.bostral.com/call
 
 ## Pages
@@ -26,6 +27,8 @@
 - [Accueil](https://www.bostral.com/): parcours, activités, contact
 - [À propos](https://www.bostral.com/a-propos/): biographie, distinctions, profils
 - [About (EN)](https://www.bostral.com/en/about/): biography, awards, profiles
+- [Vertical drama](https://www.bostral.com/vertical-drama/): missions sur le vertical drama (briefing, étude de marché, due diligence)
+- [Vertical drama (EN)](https://www.bostral.com/en/vertical-drama/): vertical drama consulting, written brief
 - [Fiction](https://www.bostral.com/fiction/): Kinzaverse, recueil Bienvenue à Kinza !, podcast, prix Alain le Bussy 2026
 - [Essais](https://www.bostral.com/essais/): essais long format
 

@@ -63,6 +63,8 @@
     "bookletUrl": "https://lens.streaming-radar.com/livret-creator-economy",
     "about": "À propos",
     "aboutUrl": "/a-propos/",
+    "vd": "Vertical drama",
+    "vdUrl": "/vertical-drama/",
     "contact": "Contact"
   },
   "about": {
@@ -72,7 +74,7 @@
     },
     "title": "À propos",
     "bio": [
-      "Ludovic Bostral est un analyste streaming français, fondateur de <a href=\"https://www.streaming-radar.com/\">Streaming Radar</a> et de <a href=\"https://www.verticaldrama.tv/\">Vertical Drama</a>, basé à Nantes.",
+      "Ludovic Bostral est un analyste français du streaming et du vertical drama, basé à Nantes. Il a construit des plateformes de streaming pendant 25 ans, de M6 Replay à Trace+, a cofondé Afrostream (Y Combinator S15) et publie Streaming Radar depuis 2025, les rapports Streaming Lens et verticaldrama.tv.",
       "Je suis Ludovic Bostral, analyste streaming et fondateur de <a href=\"https://www.streaming-radar.com/\">Streaming Radar</a>, basé à Nantes. Depuis 25 ans, je construis et j'analyse des plateformes de streaming, de M6 Replay aux marchés émergents.",
       "J'ai commencé comme développeur chez Manreo (2000-2004), puis j'ai dirigé la R&D vidéo de Netia (2004-2007). Chez M6 Web (2007-2013), d'abord chef de projet technique puis responsable R&D, j'ai créé M6 Replay et ses versions IPTV et mobile. En 2014, j'ai cofondé Afrostream, un service de SVOD dédié aux contenus afro, passé par Y Combinator (batch S15) et qui a levé 2,5 M$. J'en ai été le CTO jusqu'en 2017. En 2015, j'ai aussi été Deputy CTO vidéo dans l'équipe initiale de <a href=\"https://molotov.tv/\">Molotov</a>.",
       "J'ai ensuite été Chief Innovation Officer chez Pixagility (2017-2018, OTT et TV sur IP), CTO de Majelan (2018-2020, podcasts), CTO de Kessel (2021-2023, le Substack français), puis Senior Technology Platform Manager chez TRACE (2025-2026), où je dirigeais le produit et la technique de Trace+ sur web, mobile et TV connectée.",
@@ -168,5 +170,46 @@
     "terms": "Mentions légales",
     "essais": "Essais",
     "fiction": "Fiction"
+  },
+  "verticalDrama": {
+    "meta": {
+      "title": "Vertical drama : briefing, étude de marché, due diligence - Ludovic Bostral",
+      "description": "Missions courtes sur le vertical drama et le microdrama pour diffuseurs, plateformes, studios et investisseurs : briefing, étude de marché, due diligence."
+    },
+    "title": "Vertical drama : briefing, étude de marché, due diligence",
+    "intro": "Je suis le vertical drama depuis 2024 sur <a href=\"https://www.verticaldrama.tv/\">verticaldrama.tv</a> et chaque semaine dans <a href=\"https://www.streaming-radar.com/\">Streaming Radar</a>. Je prends un petit nombre de missions courtes pour des diffuseurs, des plateformes, des studios et des investisseurs.",
+    "offersTitle": "Missions",
+    "offers": [
+      {
+        "name": "Briefing stratégique",
+        "detail": "Préparation sur vos documents, 90 minutes en visio, puis un mémo écrit avec les prochaines étapes."
+      },
+      {
+        "name": "Étude de marché",
+        "detail": "Un pays, un segment ou une liste d'applications, avec des chiffres sourcés et datés."
+      },
+      {
+        "name": "Due diligence média et technique",
+        "detail": "Une application ou un studio : catalogue, droits, paiement, acquisition des spectateurs, technique."
+      }
+    ],
+    "priceNote": "Le prix se fixe après l'appel de cadrage.",
+    "questionsTitle": "Questions traitées le plus souvent",
+    "questions": [
+      "Lancer une application dédiée ou publier ses séries sur les réseaux sociaux ?",
+      "Que comptent les chiffres de marché d'Omdia et de Media Partners Asia, et pourquoi ils ne concordent pas ?",
+      "Que vaut le catalogue d'un studio, et qui en détient les droits ?",
+      "Comment le marché français s'organise depuis que le CNC s'est saisi du sujet en 2026 ?"
+    ],
+    "dataTitle": "D'où viennent les données",
+    "data": "Le catalogue et les classements de <a href=\"https://www.verticaldrama.tv/\">verticaldrama.tv</a>, le rapport <a href=\"https://lens.streaming-radar.com/vertical-invasion-2026\">Vertical Invasion 2026</a> sur Streaming Lens, et la base sourcée de Streaming Radar.",
+    "notTitle": "Ce que je ne fais pas",
+    "not": "Pas de mission de plus de trois mois, pas de rapport commandité, pas d'entretien payé. Si je ne peux pas être utile, je le dis pendant l'appel de cadrage. Il est gratuit.",
+    "cta": {
+      "text": "Réserver un appel de 30 minutes",
+      "url": "/call"
+    },
+    "ctaNote": "",
+    "updated": "2026-12-18"
   }
 }

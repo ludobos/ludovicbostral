@@ -63,6 +63,8 @@
     "bookletUrl": "https://lens.streaming-radar.com/creator-economy-booklet",
     "about": "About",
     "aboutUrl": "/en/about/",
+    "vd": "Vertical drama",
+    "vdUrl": "/en/vertical-drama/",
     "contact": "Contact"
   },
   "about": {
@@ -72,7 +74,7 @@
     },
     "title": "About",
     "bio": [
-      "Ludovic Bostral is a French streaming analyst, founder of <a href=\"https://www.streaming-radar.com/\">Streaming Radar</a> and <a href=\"https://www.verticaldrama.tv/\">Vertical Drama</a>, based in Nantes.",
+      "Ludovic Bostral is a French streaming and vertical drama analyst based in Nantes. He spent 25 years building streaming platforms, from M6 Replay to Trace+, co-founded Afrostream (Y Combinator S15), and publishes Streaming Radar (since 2025), the Streaming Lens reports and verticaldrama.tv.",
       "I'm Ludovic Bostral, a streaming analyst and the founder of <a href=\"https://www.streaming-radar.com/\">Streaming Radar</a>, based in Nantes, France. For 25 years I've been building and analysing streaming platforms, from M6 Replay to emerging markets.",
       "I started as a developer at Manreo (2000-2004), then led video R&D at Netia (2004-2007). At M6 Web (2007-2013), first as technical project manager and then R&D Manager, I created M6 Replay and its IPTV and mobile versions. In 2014 I co-founded Afrostream, an Afro-focused SVOD service that went through Y Combinator (S15 batch) and raised $2.5M. I was its CTO until 2017. In 2015 I was also Deputy CTO for video in the early team at <a href=\"https://molotov.tv/\">Molotov</a>.",
       "I then served as Chief Innovation Officer at Pixagility (2017-2018, OTT and TV over IP), CTO of Majelan (2018-2020, podcasts), CTO of Kessel (2021-2023, the French Substack), and Senior Technology Platform Manager at TRACE (2025-2026), in charge of product and tech for Trace+ on web, mobile and connected TV.",
@@ -168,5 +170,46 @@
     "terms": "Terms",
     "essais": "Essays",
     "fiction": "Fiction"
+  },
+  "verticalDrama": {
+    "meta": {
+      "title": "Vertical drama consulting: briefings, market studies, due diligence - Ludovic Bostral",
+      "description": "Short engagements on vertical drama and microdrama for broadcasters, platforms, studios and investors: briefings, market studies, due diligence."
+    },
+    "title": "Vertical drama: briefings, market studies, due diligence",
+    "intro": "I have covered vertical drama since 2024 on <a href=\"https://www.verticaldrama.tv/\">verticaldrama.tv</a> and every week in <a href=\"https://www.streaming-radar.com/\">Streaming Radar</a>. I take on a small number of short engagements for broadcasters, platforms, studios and investors.",
+    "offersTitle": "Engagements",
+    "offers": [
+      {
+        "name": "Strategic briefing",
+        "detail": "Preparation from your documents, 90 minutes on video, then a written memo with next steps."
+      },
+      {
+        "name": "Market study",
+        "detail": "One country, one segment or a list of apps, with sourced and dated figures."
+      },
+      {
+        "name": "Media and technical due diligence",
+        "detail": "One app or one studio: catalogue, rights, payments, user acquisition, tech stack."
+      }
+    ],
+    "priceNote": "Pricing is set after the first exchange.",
+    "questionsTitle": "Questions I am most often asked",
+    "questions": [
+      "Launch a dedicated app, or release the series on social platforms?",
+      "What do the Omdia and Media Partners Asia market figures count, and why don't they match?",
+      "What is a studio's catalogue worth, and who holds the rights?",
+      "How is the French market organising itself since the CNC took up the subject in 2026?"
+    ],
+    "dataTitle": "Where the data comes from",
+    "data": "The <a href=\"https://www.verticaldrama.tv/\">verticaldrama.tv</a> catalogue and charts, the <a href=\"https://lens.streaming-radar.com/vertical-invasion-2026\">Vertical Invasion 2026</a> report on Streaming Lens, and the sourced Streaming Radar database.",
+    "notTitle": "What I don't do",
+    "not": "No engagement longer than three months, no commissioned reports, no paid interviews. If I can't help, I say so in my first reply.",
+    "cta": {
+      "text": "Send a written brief",
+      "url": "mailto:ludovic@streaming-radar.com?subject=Vertical%20drama%20brief"
+    },
+    "ctaNote": "Write to ludovic@streaming-radar.com with the decision you have to make, your deadline, and the documents you can share. I reply in writing.",
+    "updated": "2026-12-18"
   }
 }

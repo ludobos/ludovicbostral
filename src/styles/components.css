@@ -491,6 +491,22 @@ a.profile__career-company:hover {
   padding: 4px 0;
 }
 
+/* ==================== SERVICE ==================== */
+.service__offers {
+  color: var(--text-secondary);
+  line-height: 1.7;
+}
+
+.service__offers dt {
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-top: 16px;
+}
+
+.service__cta {
+  margin: 40px 0 16px;
+}
+
 /* ==================== FICTION ==================== */
 .fiction__links {
   color: var(--text-secondary);

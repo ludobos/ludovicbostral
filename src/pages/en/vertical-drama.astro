@@ -1,0 +1,56 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getHomeContent } from '../../utils/i18n';
+
+const lang = 'en';
+const v = getHomeContent(lang).verticalDrama;
+
+const serviceLd = {
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "@id": "https://www.bostral.com/en/vertical-drama/#service",
+  url: "https://www.bostral.com/en/vertical-drama/",
+  name: v.title,
+  description: v.meta.description,
+  serviceType: "Vertical drama consulting",
+  inLanguage: lang,
+  dateModified: v.updated,
+  provider: { "@id": "https://www.bostral.com/#person" },
+  hasOfferCatalog: {
+    "@type": "OfferCatalog",
+    name: v.offersTitle,
+    itemListElement: v.offers.map((o) => ({
+      "@type": "Offer",
+      itemOffered: { "@type": "Service", name: o.name, description: o.detail }
+    }))
+  }
+};
+---
+<Base title={v.meta.title} description={v.meta.description} lang={lang} alternateUrl="/vertical-drama/" extraLd={serviceLd}>
+  <section class="about service">
+    <div class="container container--narrow">
+      <h1 class="about__title">{v.title}</h1>
+      <p class="about__bio" set:html={v.intro} />
+
+      <h2 class="about__subtitle">{v.offersTitle}</h2>
+      <dl class="service__offers">
+        {v.offers.map(o => <><dt>{o.name}</dt><dd set:html={o.detail} /></>)}
+      </dl>
+      <p class="about__bio">{v.priceNote}</p>
+
+      <h2 class="about__subtitle">{v.questionsTitle}</h2>
+      <ul class="about__list">
+        {v.questions.map(q => <li>{q}</li>)}
+      </ul>
+
+      <h2 class="about__subtitle">{v.dataTitle}</h2>
+      <p class="about__bio" set:html={v.data} />
+
+      <h2 class="about__subtitle">{v.notTitle}</h2>
+      <p class="about__bio">{v.not}</p>
+
+      <p class="service__cta"><a href={v.cta.url} class="site-header__cta">{v.cta.text}</a></p>
+      {v.ctaNote && <p class="about__bio">{v.ctaNote}</p>}
+    </div>
+  </section>
+</Base>
