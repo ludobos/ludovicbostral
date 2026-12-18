@@ -18,14 +18,14 @@
   },
   "profile": {
     "title": "What I do",
-    "intro": "I publish Streaming Radar, a weekly analysis of the streaming business, and intelligence reports on <a href=\"https://lens.streaming-radar.com/\">Lens</a>. The data is available through the <a href=\"https://lens.streaming-radar.com/mcp\">MCP server</a>. I also run <a href=\"https://verticaldrama.tv/\">verticaldrama.tv</a>, the independent editorial index of vertical drama. The free booklet <a href=\"https://lens.streaming-radar.com/creator-economy-booklet\">Creator Economy: who pays creators, and for what</a> describes eight ways to pay a creator, each through one case. I take on a small number of short engagements with broadcasters, platforms, startups and investors: executive briefings, market studies, media and technical due diligence.",
+    "intro": "I publish Streaming Radar, a weekly analysis of the streaming business, and intelligence reports on <a href=\"https://lens.streaming-radar.com/\">Lens</a>. The data is available through the <a href=\"https://lens.streaming-radar.com/mcp\">MCP server</a>. I also run <a href=\"https://www.verticaldrama.tv/\">verticaldrama.tv</a>, the independent editorial index of vertical drama. The free booklet <a href=\"https://lens.streaming-radar.com/creator-economy-booklet\">Creator Economy: who pays creators, and for what</a> describes eight ways to pay a creator, each through one case. I take on a small number of short engagements with broadcasters, platforms, startups and investors: executive briefings, market studies, media and technical due diligence.",
     "lensLink": { "text": "All reports on Lens", "url": "https://lens.streaming-radar.com/" },
     "careerTitle": "Track record",
     "career": [
       { "period": "2025-now", "company": "Streaming Radar", "url": "https://www.streaming-radar.com/", "role": "Founder", "detail": "Analysis, Lens, MCP" },
-      { "period": "2024-now", "company": "Vertical Drama", "url": "https://verticaldrama.tv/", "role": "Founder", "detail": "Vertical shows coverage" },
+      { "period": "2024-now", "company": "Vertical Drama", "url": "https://www.verticaldrama.tv/", "role": "Founder", "detail": "Vertical shows coverage" },
       { "period": "2026", "company": "FFMPuzzle", "url": "https://ffmpuzzle.com/", "role": "Creator", "detail": "ffmpuzzle.com" },
-      { "period": "2025-2026", "company": "TRACE", "url": "https://www.trace.plus/", "role": "Chief Platform Officer", "detail": "Trace+, web, mobile, TV" },
+      { "period": "2025-2026", "company": "TRACE", "url": "https://www.trace.plus/", "role": "Senior Technology Platform Manager", "detail": "Trace+, web, mobile, TV" },
       { "period": "2021-2023", "company": "Kessel", "url": "", "role": "CTO", "detail": "French Substack, newsletters" },
       { "period": "2018-2020", "company": "Majelan", "url": "", "role": "CTO", "detail": "Podcasts" },
       { "period": "2017-2018", "company": "Pixagility", "url": "", "role": "Chief Innovation Officer", "detail": "OTT, TV over IP" },
@@ -41,7 +41,7 @@
       { "text": "Essays", "url": "/essais/" },
       { "text": "Books", "url": "https://www.amazon.fr/stores/Ludovic-Bostral/author/B0F72QFZLY" },
       { "text": "Kinzaverse: two free stories in French", "url": "https://kinzaverse.com/#nouvelles-gratuites" },
-      { "text": "Vertical Drama", "url": "https://verticaldrama.tv/" },
+      { "text": "Vertical Drama", "url": "https://www.verticaldrama.tv/" },
       { "text": "Newsletter", "url": "https://www.streaming-radar.com/" }
     ],
     "award": "Alain le Bussy Award 2026 (joint first prize) for the short story \"Lume-saudade\". <a href=\"/en/fiction/\">Learn more</a>",
@@ -72,11 +72,11 @@
     },
     "title": "About",
     "bio": [
-      "Ludovic Bostral is a French streaming analyst, founder of <a href=\"https://www.streaming-radar.com/\">Streaming Radar</a> and <a href=\"https://verticaldrama.tv/\">Vertical Drama</a>, based in Nantes.",
+      "Ludovic Bostral is a French streaming analyst, founder of <a href=\"https://www.streaming-radar.com/\">Streaming Radar</a> and <a href=\"https://www.verticaldrama.tv/\">Vertical Drama</a>, based in Nantes.",
       "I'm Ludovic Bostral, a streaming analyst and the founder of <a href=\"https://www.streaming-radar.com/\">Streaming Radar</a>, based in Nantes, France. For 25 years I've been building and analysing streaming platforms, from M6 Replay to emerging markets.",
       "I started as a developer at Manreo (2000-2004), then led video R&D at Netia (2004-2007). At M6 Web (2007-2013), first as technical project manager and then R&D Manager, I created M6 Replay and its IPTV and mobile versions. In 2014 I co-founded Afrostream, an Afro-focused SVOD service that went through Y Combinator (S15 batch) and raised $2.5M. I was its CTO until 2017. In 2015 I was also Deputy CTO for video in the early team at <a href=\"https://molotov.tv/\">Molotov</a>.",
-      "I then served as Chief Innovation Officer at Pixagility (2017-2018, OTT and TV over IP), CTO of Majelan (2018-2020, podcasts), CTO of Kessel (2021-2023, the French Substack), and Chief Platform Officer at TRACE (2025-2026), in charge of product and tech for Trace+ on web, mobile and connected TV.",
-      "Since 2025 I publish <a href=\"https://www.streaming-radar.com/\">Streaming Radar</a>, a weekly analysis of the streaming business, and intelligence reports on <a href=\"https://lens.streaming-radar.com/\">Lens</a>, with their data and an MCP server. I also founded <a href=\"https://verticaldrama.tv/\">Vertical Drama</a>, covering vertical shows, and created <a href=\"https://ffmpuzzle.com/\">FFMPuzzle</a> in 2026.",
+      "I then served as Chief Innovation Officer at Pixagility (2017-2018, OTT and TV over IP), CTO of Majelan (2018-2020, podcasts), CTO of Kessel (2021-2023, the French Substack), and Senior Technology Platform Manager at TRACE (2025-2026), in charge of product and tech for Trace+ on web, mobile and connected TV.",
+      "Since 2025 I publish <a href=\"https://www.streaming-radar.com/\">Streaming Radar</a>, a weekly analysis of the streaming business, and intelligence reports on <a href=\"https://lens.streaming-radar.com/\">Lens</a>, with their data and an MCP server. I also founded <a href=\"https://www.verticaldrama.tv/\">Vertical Drama</a>, covering vertical shows, and created <a href=\"https://ffmpuzzle.com/\">FFMPuzzle</a> in 2026.",
       "I take on a small number of short engagements with broadcasters, platforms, startups and investors: executive briefings, market studies, media and technical due diligence. I also write science fiction in French: <a href=\"/en/fiction/\">fiction</a>."
     ],
     "distinctions": {
@@ -103,7 +103,7 @@
         { "text": "Substack (@ludobos)", "url": "https://substack.com/@ludobos" },
         { "text": "Medium (@ludobos)", "url": "https://medium.com/@ludobos" },
         { "text": "Streaming Radar", "url": "https://www.streaming-radar.com" },
-        { "text": "verticaldrama.tv", "url": "https://verticaldrama.tv/about/" }
+        { "text": "verticaldrama.tv", "url": "https://www.verticaldrama.tv/about/" }
       ]
     },
     "updated": "2026-12-06"

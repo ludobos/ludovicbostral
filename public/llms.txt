@@ -4,7 +4,7 @@
 
 ## Parcours
 
-- 2025-2026 : Chief Platform Officer, TRACE (produit et technique de Trace+ : web, mobile, TV connectée)
+- 2025-2026 : Senior Technology Platform Manager, TRACE (produit et technique de Trace+ : web, mobile, TV connectée)
 - 2021-2023 : CTO, Kessel (newsletters)
 - 2018-2020 : CTO, Majelan (podcasts)
 - 2017-2018 : Chief Innovation Officer, Pixagility (OTT, TV sur IP)
@@ -39,7 +39,7 @@
 
 - [Streaming Lens](https://lens.streaming-radar.com/): rapports et données de marché, serveur MCP
 - [Streaming Radar](https://www.streaming-radar.com/): analyse hebdomadaire
-- [Vertical Drama](https://verticaldrama.tv/): couverture des shows verticaux
+- [Vertical Drama](https://www.verticaldrama.tv/): couverture des shows verticaux
 - [Kinzaverse](https://kinzaverse.com/): univers de fiction
 - [LinkedIn](https://www.linkedin.com/in/ludovicbostral/)
 - [Wikidata](https://www.wikidata.org/wiki/Q142283783)
